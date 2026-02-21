@@ -1,0 +1,8 @@
+.env
+node_modules/
+out/
+dist/
+assets/clips/
+public/clips/
+public/photos/
+*.mp4
