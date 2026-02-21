@@ -4,10 +4,14 @@
   "description": "Emotion machine: transform old family photos into shareable video montages",
   "scripts": {
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts MemoryVideo out/memory-video.mp4 --codec=h264 --crf=18",
+    "render": "npx tsx scripts/render.ts",
     "generate-clips": "npx tsx scripts/generate-clips.ts",
     "generate-clips:veo": "npx tsx scripts/generate-clips.ts --provider veo",
     "generate-clips:fal": "npx tsx scripts/generate-clips.ts --provider fal",
+    "generate-clips:hailuo-fast": "npx tsx scripts/generate-clips.ts --provider fal --model hailuo-fast",
+    "generate-clips:hailuo-pro": "npx tsx scripts/generate-clips.ts --provider fal --model hailuo-pro",
+    "generate-clips:ltx2": "npx tsx scripts/generate-clips.ts --provider fal --model ltx2",
+    "generate-prompts": "npx tsx scripts/generate-prompts.ts",
     "prepare-video": "npx tsx scripts/prepare-composition.ts"
   },
   "dependencies": {
