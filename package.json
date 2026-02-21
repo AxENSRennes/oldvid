@@ -6,6 +6,8 @@
     "studio": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts MemoryVideo out/memory-video.mp4 --codec=h264 --crf=18",
     "generate-clips": "npx tsx scripts/generate-clips.ts",
+    "generate-clips:veo": "npx tsx scripts/generate-clips.ts --provider veo",
+    "generate-clips:fal": "npx tsx scripts/generate-clips.ts --provider fal",
     "prepare-video": "npx tsx scripts/prepare-composition.ts"
   },
   "dependencies": {
