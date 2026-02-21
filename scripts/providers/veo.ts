@@ -1,7 +1,7 @@
 import "dotenv/config";
 import * as fs from "fs";
 import * as path from "path";
-import { ManifestEntry, PROMPT } from "./types";
+import { ManifestEntry, loadPrompts } from "./types";
 
 const CLIPS_DIR = path.resolve("assets/clips");
 
@@ -24,6 +24,7 @@ export async function generateClipsVeo(
 
   const ai = new GoogleGenAI({ apiKey: process.env.GOOGLE_API_KEY });
   const photosDir = path.resolve("assets/photos");
+  const prompts = loadPrompts(photos);
 
   // Phase 1 — Submit all
   console.log(`Submitting ${photos.length} photos to Veo...\n`);
@@ -35,12 +36,14 @@ export async function generateClipsVeo(
       const imageBuffer = fs.readFileSync(photoPath);
       const base64Image = imageBuffer.toString("base64");
       const mimeType = `image/${path.extname(photo).slice(1).replace("jpg", "jpeg")}`;
+      const prompt = prompts[id];
 
       console.log(`  Submitted: ${photo}`);
+      console.log(`    Prompt: "${prompt}"`);
 
       const operation = await ai.models.generateVideos({
         model: "veo-3.1-generate-preview",
-        prompt: PROMPT,
+        prompt,
         image: {
           imageBytes: base64Image,
           mimeType,

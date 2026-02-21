@@ -1,7 +1,44 @@
 {
   "title": "Our Family Memories",
   "dedication": "For Mom & Dad — with love, always.",
-  "photos": [],
+  "photos": [
+    {
+      "id": "01-family-watching-tv-1958",
+      "originalPath": "photos/01-family-watching-tv-1958.jpg",
+      "clipPath": "clips/01-family-watching-tv-1958.mp4",
+      "durationInSeconds": 6
+    },
+    {
+      "id": "02-family-portrait-1950s",
+      "originalPath": "photos/02-family-portrait-1950s.jpg",
+      "clipPath": "clips/02-family-portrait-1950s.mp4",
+      "durationInSeconds": 6
+    },
+    {
+      "id": "03-family-beside-window-1950s",
+      "originalPath": "photos/03-family-beside-window-1950s.jpg",
+      "clipPath": "clips/03-family-beside-window-1950s.mp4",
+      "durationInSeconds": 6
+    },
+    {
+      "id": "04-family-of-six-1950s",
+      "originalPath": "photos/04-family-of-six-1950s.jpg",
+      "clipPath": "clips/04-family-of-six-1950s.mp4",
+      "durationInSeconds": 6
+    },
+    {
+      "id": "05-vintage-family-england-1900",
+      "originalPath": "photos/05-vintage-family-england-1900.jpg",
+      "clipPath": "clips/05-vintage-family-england-1900.mp4",
+      "durationInSeconds": 6
+    },
+    {
+      "id": "06-brennan-family-waterford-1926",
+      "originalPath": "photos/06-brennan-family-waterford-1926.jpg",
+      "clipPath": "clips/06-brennan-family-waterford-1926.mp4",
+      "durationInSeconds": 6
+    }
+  ],
   "musicPath": null,
   "fps": 30,
   "width": 1920,
