@@ -2,7 +2,7 @@
 node_modules/
 out/
 dist/
-assets/clips/
+assets/
 public/clips/
 public/photos/
 *.mp4
